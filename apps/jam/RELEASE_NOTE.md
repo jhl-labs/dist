@@ -1,5 +1,41 @@
 # jam release notes
 
+## JAM v0.47.0
+
+- Source commit: `a790e7b0b37c193d8f616e15c849e800d8226a7f`
+- Build runner: `jhl-space`
+- Distribution tag: `jam-v0.47.0`
+- Metrics spec: `v15.0.0`
+
+### Artifacts
+
+- SHA256SUMS
+- jam_v0.47.0_darwin_amd64
+- jam_v0.47.0_darwin_amd64.tar.gz
+- jam_v0.47.0_darwin_arm64
+- jam_v0.47.0_darwin_arm64.tar.gz
+- jam_v0.47.0_linux_amd64
+- jam_v0.47.0_linux_amd64.tar.gz
+- jam_v0.47.0_linux_arm64
+- jam_v0.47.0_linux_arm64.tar.gz
+- jam_v0.47.0_windows_amd64.exe
+- jam_v0.47.0_windows_amd64.tar.gz
+- jam_v0.47.0_windows_arm64.exe
+- jam_v0.47.0_windows_arm64.tar.gz
+
+### Changes
+
+- release: JAM v0.47.0 metrics v15.0.0 — review fixes, companion v0.4, suite Pages (a790e7b)
+- release: JAM v0.46.0 metrics v14.5.0 — docs/18 P4 complete (01c9164)
+- release: JAM v0.45.0 — docs/18 P3: AX readiness report section (1639894)
+- release: JAM v0.44.0 metrics v14.4.0 — docs/18 P2: CHURN-01, CHURN-02 (2028d80)
+- release: JAM v0.43.0 metrics v14.3.0 — docs/18 P1: HYG-15, HYG-18 (76ff304)
+- docs: AX·AI productivity metrics design proposal (doc 18) (1bef788)
+- release: JAM v0.42.0 metrics v14.2.0 — four zero-debt calibration signals (f3a3d86)
+- release: JAM v0.41.0 metrics v14.1.0 — RES-04, HYG-13, god-type marker hardening (6a1a934)
+
+---
+
 ## JAM v0.40.0
 
 - Source commit: `4435c894b03ac6340d6884a8c9ba1a1d880219c5`
