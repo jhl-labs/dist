@@ -1,5 +1,42 @@
 # security-cli release notes
 
+## security-cli v0.4.0
+
+- Source commit: `df518362b8dfc2d5d809cf77cb477ed8b3b7a077`
+- Build runner: `jhl-space`
+- Distribution tag: `security-cli-v0.4.0`
+
+### Artifacts
+
+- SHA256SUMS
+- security-cli_v0.4.0_darwin_amd64
+- security-cli_v0.4.0_darwin_amd64.tar.gz
+- security-cli_v0.4.0_darwin_arm64
+- security-cli_v0.4.0_darwin_arm64.tar.gz
+- security-cli_v0.4.0_linux_amd64
+- security-cli_v0.4.0_linux_amd64.tar.gz
+- security-cli_v0.4.0_linux_arm64
+- security-cli_v0.4.0_linux_arm64.tar.gz
+- security-cli_v0.4.0_windows_amd64.exe
+- security-cli_v0.4.0_windows_amd64.tar.gz
+- security-cli_v0.4.0_windows_arm64.exe
+- security-cli_v0.4.0_windows_arm64.tar.gz
+
+### Changes
+
+- ci: drop Dependabot config that cannot run on this org's runners (df51836)
+- Refresh dependencies and harden the scan, install, and release paths (ae189ae)
+- Merge pull request #7 from jhl-labs/fix/ci-artifact-uploads (2c80d91)
+- ci: stop artifact uploads from failing otherwise-passing runs (9e57b44)
+- Merge pull request #6 from jhl-labs/feat/ai-review (1ada97b)
+- Merge pull request #5 from jhl-labs/feat/public-go-api (e587b3d)
+- Merge pull request #2 from jhl-labs/feat/triage-and-diff-scope (80f88bb)
+- feat: add opt-in model-assisted review (9ecdde9)
+- refactor: promote the report, config, and policy layers to pkg/ (c331f30)
+- feat: add per-finding triage and diff-scoped gating (cade1ab)
+
+---
+
 ## security-cli v0.3.0
 
 - Source commit: `3c70df35e6a09abb9ba39e14c1b8bc0f7779b4f8`
