@@ -1,5 +1,39 @@
 # spec-cli release notes
 
+## spec-cli v0.4.0
+
+- Source commit: `ddc988f7224fdbb8b0299637ed6258406223e191`
+- Build runner: `jhl-space`
+- Distribution tag: `spec-cli-v0.4.0`
+
+### Artifacts
+
+- SHA256SUMS
+- spec-cli_v0.4.0_darwin_amd64
+- spec-cli_v0.4.0_darwin_amd64.tar.gz
+- spec-cli_v0.4.0_darwin_arm64
+- spec-cli_v0.4.0_darwin_arm64.tar.gz
+- spec-cli_v0.4.0_linux_amd64
+- spec-cli_v0.4.0_linux_amd64.tar.gz
+- spec-cli_v0.4.0_linux_arm64
+- spec-cli_v0.4.0_linux_arm64.tar.gz
+- spec-cli_v0.4.0_windows_amd64.exe
+- spec-cli_v0.4.0_windows_amd64.tar.gz
+- spec-cli_v0.4.0_windows_arm64.exe
+- spec-cli_v0.4.0_windows_arm64.tar.gz
+
+### Changes
+
+- ci: publish Pages from the gh-pages branch instead of an artifact (ddc988f)
+- docs: sync the suite kit (segmented control, terminal colours) (73b9340)
+- docs: prepare v0.4.0 release metadata (f23bbb4)
+- docs: add the Pages site on the JHL Quality Suite kit (25464ce)
+- ci: add CI and Pages workflows and harden the release workflow (536b53d)
+- fix: run the installer when piped into bash and harden downloads (fa8bae3)
+- fix: treat the analyzed checkout as untrusted input and add the unverified gate (0d96aa8)
+
+---
+
 ## spec-cli v0.3.0
 
 - Source commit: `09f7dfd129b11e4d08c03e092044f5e1e64d4041`
