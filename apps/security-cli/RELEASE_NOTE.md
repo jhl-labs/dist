@@ -1,5 +1,37 @@
 # security-cli release notes
 
+## security-cli v0.5.0
+
+- Source commit: `03913bc8812f7c249e0eb630716c47aa2ae1e5e5`
+- Build runner: `jhl-space`
+- Distribution tag: `security-cli-v0.5.0`
+
+### Artifacts
+
+- SHA256SUMS
+- security-cli_v0.5.0_darwin_amd64
+- security-cli_v0.5.0_darwin_amd64.tar.gz
+- security-cli_v0.5.0_darwin_arm64
+- security-cli_v0.5.0_darwin_arm64.tar.gz
+- security-cli_v0.5.0_linux_amd64
+- security-cli_v0.5.0_linux_amd64.tar.gz
+- security-cli_v0.5.0_linux_arm64
+- security-cli_v0.5.0_linux_arm64.tar.gz
+- security-cli_v0.5.0_windows_amd64.exe
+- security-cli_v0.5.0_windows_amd64.tar.gz
+- security-cli_v0.5.0_windows_arm64.exe
+- security-cli_v0.5.0_windows_arm64.tar.gz
+
+### Changes
+
+- release: security-cli v0.5.0 — source provenance, hardened git, portable secret paths (03913bc)
+- ci: publish Pages from the gh-pages branch instead of an artifact (7196ded)
+- docs: move the site onto the JHL Quality Suite kit and link it to JAM, test-cli and spec-cli (0879591)
+- docs: rebuild the documentation site from a single source (2ffc624)
+- docs: point install metadata and download links at v0.4.0 (eb98530)
+
+---
+
 ## security-cli v0.4.0
 
 - Source commit: `df518362b8dfc2d5d809cf77cb477ed8b3b7a077`
