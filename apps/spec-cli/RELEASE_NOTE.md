@@ -1,5 +1,34 @@
 # spec-cli release notes
 
+## spec-cli v0.5.0
+
+- Source commit: `3e36e59005650dad0f199beb269f89c6fc5db2c3`
+- Build runner: `jhl-space`
+- Distribution tag: `spec-cli-v0.5.0`
+
+### Artifacts
+
+- SHA256SUMS
+- spec-cli_v0.5.0_darwin_amd64
+- spec-cli_v0.5.0_darwin_amd64.tar.gz
+- spec-cli_v0.5.0_darwin_arm64
+- spec-cli_v0.5.0_darwin_arm64.tar.gz
+- spec-cli_v0.5.0_linux_amd64
+- spec-cli_v0.5.0_linux_amd64.tar.gz
+- spec-cli_v0.5.0_linux_arm64
+- spec-cli_v0.5.0_linux_arm64.tar.gz
+- spec-cli_v0.5.0_windows_amd64.exe
+- spec-cli_v0.5.0_windows_amd64.tar.gz
+- spec-cli_v0.5.0_windows_arm64.exe
+- spec-cli_v0.5.0_windows_arm64.tar.gz
+
+### Changes
+
+- test: give the submodule commit an identity so it runs without global git config (3e36e59)
+- release: spec-cli v0.5.0 — source provenance, dirty-tree evidence, hardened git (a0c0b1a)
+
+---
+
 ## spec-cli v0.4.0
 
 - Source commit: `ddc988f7224fdbb8b0299637ed6258406223e191`
