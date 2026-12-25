@@ -1,5 +1,34 @@
 # jam release notes
 
+## JAM v0.49.0
+
+- Source commit: `d251cba545a628f5e5befc9c7495a352a0791370`
+- Build runner: `jhl-space`
+- Distribution tag: `jam-v0.49.0`
+- Metrics spec: `v17.0.0`
+
+### Artifacts
+
+- SHA256SUMS
+- jam_v0.49.0_darwin_amd64
+- jam_v0.49.0_darwin_amd64.tar.gz
+- jam_v0.49.0_darwin_arm64
+- jam_v0.49.0_darwin_arm64.tar.gz
+- jam_v0.49.0_linux_amd64
+- jam_v0.49.0_linux_amd64.tar.gz
+- jam_v0.49.0_linux_arm64
+- jam_v0.49.0_linux_arm64.tar.gz
+- jam_v0.49.0_windows_amd64.exe
+- jam_v0.49.0_windows_amd64.tar.gz
+- jam_v0.49.0_windows_arm64.exe
+- jam_v0.49.0_windows_arm64.tar.gz
+
+### Changes
+
+- release: JAM v0.49.0 metrics v17.0.0 — detector fixes, maintainability refactor (d251cba)
+
+---
+
 ## JAM v0.48.0
 
 - Source commit: `6227c6e01c7cdeb2f6632e261895aeb14d437cfe`
