@@ -1,5 +1,33 @@
 # spec-cli release notes
 
+## spec-cli v0.5.1
+
+- Source commit: `973cd85c9aa4736f59f2f7eaf1f240c554aa15d8`
+- Build runner: `jhl-space`
+- Distribution tag: `spec-cli-v0.5.1`
+
+### Artifacts
+
+- SHA256SUMS
+- spec-cli_v0.5.1_darwin_amd64
+- spec-cli_v0.5.1_darwin_amd64.tar.gz
+- spec-cli_v0.5.1_darwin_arm64
+- spec-cli_v0.5.1_darwin_arm64.tar.gz
+- spec-cli_v0.5.1_linux_amd64
+- spec-cli_v0.5.1_linux_amd64.tar.gz
+- spec-cli_v0.5.1_linux_arm64
+- spec-cli_v0.5.1_linux_arm64.tar.gz
+- spec-cli_v0.5.1_windows_amd64.exe
+- spec-cli_v0.5.1_windows_amd64.tar.gz
+- spec-cli_v0.5.1_windows_arm64.exe
+- spec-cli_v0.5.1_windows_arm64.tar.gz
+
+### Changes
+
+- release: spec-cli v0.5.1 — maintainability refactor, tests, no behaviour change (973cd85)
+
+---
+
 ## spec-cli v0.5.0
 
 - Source commit: `3e36e59005650dad0f199beb269f89c6fc5db2c3`
