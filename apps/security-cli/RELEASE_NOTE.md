@@ -1,5 +1,33 @@
 # security-cli release notes
 
+## security-cli v0.6.0
+
+- Source commit: `928d04905dbf2fd8b653f1710d44518d2c24ba99`
+- Build runner: `jhl-space`
+- Distribution tag: `security-cli-v0.6.0`
+
+### Artifacts
+
+- SHA256SUMS
+- security-cli_v0.6.0_darwin_amd64
+- security-cli_v0.6.0_darwin_amd64.tar.gz
+- security-cli_v0.6.0_darwin_arm64
+- security-cli_v0.6.0_darwin_arm64.tar.gz
+- security-cli_v0.6.0_linux_amd64
+- security-cli_v0.6.0_linux_amd64.tar.gz
+- security-cli_v0.6.0_linux_arm64
+- security-cli_v0.6.0_linux_arm64.tar.gz
+- security-cli_v0.6.0_windows_amd64.exe
+- security-cli_v0.6.0_windows_amd64.tar.gz
+- security-cli_v0.6.0_windows_arm64.exe
+- security-cli_v0.6.0_windows_arm64.tar.gz
+
+### Changes
+
+- release: security-cli v0.6.0 — tool trust hardening, maintainability refactor (928d049)
+
+---
+
 ## security-cli v0.5.0
 
 - Source commit: `03913bc8812f7c249e0eb630716c47aa2ae1e5e5`
